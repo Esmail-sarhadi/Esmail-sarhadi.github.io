@@ -1,0 +1,102 @@
+export const LINKS = {
+  github: "https://github.com/Esmail-sarhadi",
+  repos: "https://github.com/Esmail-sarhadi?tab=repositories",
+  email: "mailto:sarhadiesmail@gmail.com",
+  linkedin: "https://linkedin.com/in/esmail-sarhadi",
+  resume: "https://esmailsarhadi.mycvresume.ir/",
+  x: "https://twitter.com/esmail62535258",
+};
+
+// Editorial layer: which projects are featured and what the one-line summary
+// says. Stars, forks, releases, commits and dates always come from profile.json.
+export const FEATURED = [
+  { name: "esp32-agent-skills", tag: "Flagship", cat: ["firmware", "ai"], art: "shield",
+    en: "201 agent skills and 10 checkers that stop AI coding agents from writing ESP32 firmware that compiles and then kills the board. A Claude Code plugin.",
+    fa: "۲۰۱ مهارت عامل و ۱۰ بازرس که جلوی نوشتن فریم‌ور ESP32ای را می‌گیرند که کامپایل می‌شود و بعد برد را می‌کُشد. افزونهٔ Claude Code." },
+  { name: "esp32-ota-web-server", tag: "Firmware", cat: ["firmware"], art: "ota",
+    en: "Over-the-air firmware updates served from a web page hosted on the ESP32 itself. Upload a binary and the device reboots into it.",
+    fa: "به‌روزرسانی بی‌سیم فریم‌ور از یک صفحهٔ وب روی خودِ ESP32. فایل را بفرست، دستگاه به آن بوت می‌شود." },
+  { name: "esp32_snmp", tag: "Industrial", cat: ["industrial", "firmware"], art: "network",
+    en: "SNMP v2 agent on an ESP32 over Ethernet (ENC28J60) and Wi-Fi, so a microcontroller shows up as a first-class node in network monitoring.",
+    fa: "عامل SNMP v2 روی ESP32 از طریق اترنت و وای‌فای؛ تا میکروکنترلر یک گرهٔ درجه‌یک در پایش شبکه باشد." },
+  { name: "Shihlin-drive", tag: "Field bus", cat: ["industrial"], art: "drive",
+    en: "RS-485 link to a Shihlin SH040 7.5 kW variable-frequency drive: read parameters and write setpoints from a controller.",
+    fa: "ارتباط RS-485 با درایو دور متغیر Shihlin SH040 با توان ۷٫۵ کیلووات: خواندن پارامترها و نوشتن نقطهٔ تنظیم." },
+  { name: "LoRa-ESP32-Communication", tag: "Radio", cat: ["radio", "firmware"], art: "radio",
+    en: "Reference implementation for LoRa links on ESP32: setup, framing, transmit and receive with RFM95 modules.",
+    fa: "پیاده‌سازی مرجع لینک LoRa روی ESP32: راه‌اندازی، قاب‌بندی، ارسال و دریافت با ماژول‌های RFM95." },
+  { name: "Lora-Esp32-ThingSpeak", tag: "Radio", cat: ["radio", "firmware"], art: "nodes",
+    en: "Multi-node LoRa network. Several transmitters report temperature and humidity to a central server, with an optional uplink to ThingSpeak.",
+    fa: "شبکهٔ چندگرهی LoRa؛ چند فرستنده دما و رطوبت را به سرور مرکزی می‌فرستند و در صورت نیاز به ThingSpeak می‌رود." },
+  { name: "heathguard", tag: "Monitoring", cat: ["radio", "firmware"], art: "pulse",
+    en: "Environmental and health monitoring platform: sensor acquisition, thresholds and an operator-facing view of the room.",
+    fa: "سامانهٔ پایش محیط و سلامت: دریافت از حس‌گر، آستانه‌ها و نمای اپراتور از اتاقی که دستگاه در آن است." },
+  { name: "talking-skeleton", tag: "Interactive", cat: ["app", "firmware"], art: "skeleton",
+    en: "Animated anatomical model with per-organ LEDs, DFPlayer Mini audio and a moving jaw, driven over Bluetooth with an Android controller.",
+    fa: "مدل آناتومی متحرک با LED برای هر اندام، صدای DFPlayer Mini و فک متحرک؛ کنترل با بلوتوث و یک اپ اندرویدی." },
+  { name: "espresso-english-android", tag: "Android", cat: ["app"], art: "phone",
+    en: "Offline English learning app for Persian speakers: synced lyrics, a floating translator and 208 lessons. Kotlin, Compose and a React PWA.",
+    fa: "اپ یادگیری آفلاین انگلیسی برای فارسی‌زبانان: متن ترانهٔ همگام، مترجم شناور و ۲۰۸ درس. Kotlin، Compose و یک PWA با React." },
+  { name: "zcode-gateway", tag: "Self-hosted", cat: ["ai", "app"], art: "gateway",
+    en: "Self-hosted OpenAI and Anthropic compatible gateway over your ZCode accounts, with an account pool, web dashboard and HTML reports.",
+    fa: "دروازهٔ خودمیزبانِ سازگار با OpenAI و Anthropic روی حساب‌های ZCode؛ با استخر حساب، داشبورد وب و گزارش HTML." },
+  { name: "hackerrank-verified", tag: "Testing", cat: ["ai"], art: "check",
+    en: "AI-written HackerRank solutions checked by a compiler, a sample test and a brute-force cross-check. Three of eight survived.",
+    fa: "راه‌حل‌های HackerRank نوشته‌شده با هوش مصنوعی که کامپایلر، یک تست نمونه و یک بررسی brute-force آن‌ها را می‌سنجند. سه تا از هشت تا پذیرفته شدند." },
+  { name: "binary-encoding-visualization", tag: "Desktop", cat: ["app"], art: "wave",
+    en: "Python GUI that visualises line coding side by side: Unipolar, NRZ-L, NRZ-I, RZ, Manchester, Differential Manchester and AMI.",
+    fa: "رابط گرافیکی پایتون برای نمایش کنار همِ کدگذاری خط: Unipolar، NRZ-L، NRZ-I، RZ، Manchester، Manchester تفاضلی و AMI." },
+];
+
+export const ALSO = [
+  ["enc28j60-esp32-library", "Fixed and stabilised ENC28J60 Ethernet driver for ESP32", "درایور اترنت ENC28J60 برای ESP32، اصلاح و پایدارسازی‌شده"],
+  ["ESP32-NMEA-Generator-Decoder-Mqtt", "Generates and parses NMEA sentences on-device, published over MQTT", "تولید و تجزیهٔ جمله‌های NMEA روی خودِ دستگاه و انتشار روی MQTT"],
+  ["ESP32-Smart-Touch-Control-System", "Touch control with scheduling and live state sync to a web UI", "کنترل لمسی با زمان‌بندی و همگام‌سازی زندهٔ وضعیت با رابط وب"],
+  ["IoT-Temperature-and-Humidity-Monitor-with-ESP32", "DHT21 monitoring with lamp control and CSV export", "پایش با DHT21، کنترل لامپ و خروجی CSV از مرورگر"],
+  ["ESP32-BT-TempRelay", "Bluetooth telemetry plus relay control, no network required", "تله‌متری بلوتوث به‌همراه کنترل رله، بدون نیاز به شبکه"],
+  ["SmartCool-IoT", "Evaporative-cooler controller with touch input and MQTT", "کنترلر کولر آبی با ورودی لمسی و MQTT"],
+  ["esp32-ota-update-example", "Minimal OTA update example, kept small on purpose", "نمونهٔ حداقلی به‌روزرسانی OTA، عمداً کوچک نگه داشته شده"],
+  ["Face-Recognition-Attendance-System", "OpenCV and face_recognition attendance logging to CSV", "ثبت حضور با OpenCV و face_recognition و ذخیره در CSV"],
+  ["esp32-agent-skills-site", "Showcase site: live pin map, browser checkers, skill constellation", "سایت معرفی: نقشهٔ زندهٔ پین‌ها، بازرس‌های مرورگری، صورت فلکی مهارت‌ها"],
+  ["xray-panel", "Single-node Xray control panel with a modern dashboard", "پنل کنترل تک‌گرهی Xray با داشبورد امروزی"],
+];
+
+export const GROUPS = [
+  { key: "firmware", ac: "gold",
+    en: ["Firmware", "Bare-metal C/C++ on ESP32 and STM32: OTA, watchdogs, on-device web servers."],
+    fa: ["فریم‌ور", "C/C++ خام روی ESP32 و STM32: OTA، واچ‌داگ و وب‌سرور روی خودِ دستگاه."],
+    match: ["esp32", "stm32", "ota", "firmware", "arduino", "platformio", "freertos", "watchdog", "neopixel", "rfm23", "iot"] },
+  { key: "industrial", ac: "ember",
+    en: ["Industrial bus", "RS-485 drives, SNMP agents, NMEA/GPS processing and IEC 60870 telecontrol."],
+    fa: ["گذرگاه صنعتی", "درایوهای RS-485، عامل‌های SNMP، پردازش NMEA/GPS و تله‌کنترل IEC 60870."],
+    match: ["modbus", "rs-485", "rs485", "shihlin", "snmp", "nmea", "iec 60870", "scada", "gpgga", "enc28j60"] },
+  { key: "radio", ac: "sage",
+    en: ["Radio & sensing", "LoRa multi-node networks, Bluetooth telemetry, environmental and air-quality sensing."],
+    fa: ["رادیو و حس‌گر", "شبکه‌های چندگرهی LoRa، تله‌متری بلوتوث و حس‌گرهای محیطی و کیفیت هوا."],
+    match: ["lora", "rfm95", "bluetooth", "dht", "mq135", "sensor", "temperature", "humidity", "air-quality", "touch", "air", "monitor"] },
+  { key: "ai", ac: "plum",
+    en: ["AI tooling", "Agent skills, self-hosted LLM gateways and harnesses that verify AI output."],
+    fa: ["ابزار هوش مصنوعی", "مهارت‌های عامل، دروازه‌های خودمیزبان مدل زبانی و ابزارهای راستی‌آزمایی خروجی هوش مصنوعی."],
+    match: ["agent", "llm", "mcp", "openai", "anthropic", "gateway", "hackerrank", "zcode", "face-recognition", "mnist", "rnn", "opencv", "mediapipe", "knn", "cnn", "neural", "classification", "prediction", "sentiment"] },
+  { key: "apps", ac: "slate",
+    en: ["Apps & dashboards", "Flask and React/Next.js front-ends, Android apps in Kotlin and Compose."],
+    fa: ["اپ و داشبورد", "فرانت‌اند با Flask و React/Next.js و اپ اندروید با Kotlin و Compose."],
+    match: ["flask", "react", "android", "kotlin", "compose", "dashboard", "gui", "tkinter", "pwa", "attendance", "management", "smart-assistant", "game", "pygame", "invoice", "university", "cipher", "tree", "hotel", "router", "resume", "log-db", "interpreter", "calculator", "pendulum"] },
+];
+
+export const CHIPS = [
+  ["C++", "C++"], ["C", "C"], ["Python", "PYTHON"], ["Kotlin", "KOTLIN"], ["TypeScript", "TYPESCRIPT"],
+  ["JavaScript", "JAVASCRIPT"], ["C#", "C#"], ["ESP32", "ESP32"], ["LoRa", "LORA"], ["MQTT", "MQTT"],
+  ["SNMP", "SNMP"], ["NMEA", "NMEA"], ["RS-485", "SHIHLIN"], ["ENC28J60", "ENC28J60"], ["OTA", "OTA"],
+  ["Compose", "ESPRESSO"], ["FastAPI", "XRAY"], ["OpenCV", "FACE-RECOGNITION"], ["Tkinter", "BINARY-ENCODING"],
+];
+
+export const TIMELINE = [
+  { year: "2018", en: ["Joined GitHub", "Account created in December 2018."], fa: ["پیوستن به گیت‌هاب", "حساب در دسامبر ۲۰۱۸ ساخته شد."] },
+  { year: "2024", en: ["Back catalogue published", "49 public repositories in one year: ESP32 web servers, LoRa links, NMEA and SNMP tooling, LoRa-to-ThingSpeak networks."],
+    fa: ["انتشار کارهای پیشین", "۴۹ مخزن عمومی در یک سال: وب‌سرورهای ESP32، لینک‌های LoRa، ابزار NMEA و SNMP و شبکه‌های LoRa به ThingSpeak."] },
+  { year: "2025", en: ["Industrial and product work", "RS-485 drive control, an SNMP agent, the ENC28J60 driver, dashboards and self-hosted services."],
+    fa: ["کار صنعتی و محصول", "کنترل درایو با RS-485، یک عامل SNMP، درایور ENC28J60، داشبوردها و سرویس‌های خودمیزبان."] },
+  { year: "2026", en: ["Agents meet hardware", "esp32-agent-skills with a v2.0 release, its showcase site, self-hosted gateways and a verified-solutions test harness."],
+    fa: ["عامل‌ها و سخت‌افزار", "esp32-agent-skills با انتشار نسخهٔ v2.0، سایت معرفی آن، دروازه‌های خودمیزبان و یک ابزار آزمون برای راستی‌آزمایی راه‌حل‌ها."] },
+];
